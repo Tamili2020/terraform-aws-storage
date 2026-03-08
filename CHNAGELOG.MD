@@ -95,3 +95,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 |---|---|---|
 | 1.0.0 | 2026-03-08 | Production ready release |
 | 0.2.0 | 2026-03-07 | Va
+
+#versioning update
+
+## [2.0.0] - 2026-03-06
+versioning status ahs been hard coded
